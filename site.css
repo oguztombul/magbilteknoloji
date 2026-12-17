@@ -102,3 +102,11 @@ button,a{transition:background .2s,color .2s}
 }
 @media(max-width:850px){#sektorler{grid-template-columns:minmax(0,1fr)}.scene,#pins{grid-area:2/1/3/2}}
 @media(max-width:360px){.wa{padding:8px;gap:3px}#menu{margin-left:11px}}
+.location{display:grid;grid-template-columns:2fr 3fr;align-items:center;gap:4vw;border-top:1px solid #fff4;margin-top:32px;padding-top:40px}
+.location address{font-style:normal;line-height:1.7}
+.location strong{display:inline-block;font-size:26px;margin-bottom:12px}
+.location a{margin:12px 0 0;line-height:1.4}
+.location a:first-of-type{text-decoration:underline;text-underline-offset:4px}
+.location iframe{width:100%;height:335px;border:0;border-radius:8px}
+@media(max-width:720px){.location{grid-template-columns:1fr;gap:28px}.location iframe{height:290px}}
+.location span{display:block;margin-top:14px;font-size:14px;color:#ddd}.location span a{margin:0;color:var(--gold)}

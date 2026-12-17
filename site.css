@@ -12,8 +12,8 @@ button{background:none;padding:0;border:none}
 header,nav,.brand,.wa,.rail,#tabs,.controls,.cta{display:flex;align-items:center}
 header,.rail{justify-content:space-between;height:102px}
 header{border-bottom:1px solid #fff4;z-index:3}
-.brand{font-size:35px;letter-spacing:-2px;font-weight:800;gap:9px}
-.brand img{width:172px}
+.brand{flex:none;width:clamp(175px,15vw,226px);min-height:48px}
+.brand img{width:100%;height:auto;display:block}
 nav{gap:3vw;font-size:15px}
 .wa{gap:10px;border:1px solid #fffa;padding:12px 20px;border-radius:40px;font-weight:700;font-size:14px}
 #menu{display:none}
@@ -77,7 +77,7 @@ nav{gap:2vw}
 #pins button:before,#pins button:after,#pins .flip:before,#pins .flip:after{left:calc(100% + 35px);top:30px}
 #pins button:before,#pins .flip:before{transform:rotate(-163deg);width:37px}
 header{height:auto;grid-row:1;border:none}
-.brand{font-size:26px}.brand img{width:clamp(98px,31vw,135px)}
+.brand{width:clamp(118px,40vw,182px)}
 .wa{margin-left:auto;font-size:12px;padding:8px 11px;gap:5px}
 #menu{display:block;margin-left:15px;font-size:22px}
 nav{display:none;position:absolute;left:0;right:0;top:73px;padding:20px 5vw;background:#151513}
@@ -101,3 +101,4 @@ button,a{transition:background .2s,color .2s}
 .scene img{object-fit:cover}
 }
 @media(max-width:850px){#sektorler{grid-template-columns:minmax(0,1fr)}.scene,#pins{grid-area:2/1/3/2}}
+@media(max-width:360px){.wa{padding:8px;gap:3px}#menu{margin-left:11px}}

@@ -1,6 +1,6 @@
 # Magbil Teknoloji kataloğu
 
-18 sayfa, A4. Metin ve tasarım ayrıdır.
+17 sayfa, A4. Metin ve tasarım ayrıdır.
 
 ## PDF üretmek
 

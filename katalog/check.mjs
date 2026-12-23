@@ -2,7 +2,7 @@
 import fs from 'fs'
 import {chromium} from 'playwright-core'
 import {PDFDocument} from 'pdf-lib'
-const errors=[],MAX_MB=10,PAGES=18,SAFE_MM=5,MIN_PT=7.5
+const errors=[],MAX_MB=10,PAGES=17,SAFE_MM=5,MIN_PT=7.5
 const norm=s=>s.replace(/[’']/g,"'").replace(/\*\*/g,'').replace(/\s+/g,' ')
 const content=JSON.parse(fs.readFileSync('content/katalog.json','utf8'))
 const strings=o=>typeof o==='string'?[o]:Object.values(o).flatMap(strings)

@@ -6,11 +6,11 @@ import {chromium} from 'playwright-core'
 import {PDFDocument} from 'pdf-lib'
 import {cover,about,overview} from './src/pages-front.mjs'
 import {wifi,fiber,firewall,server,support,pbx} from './src/pages-it.mjs'
-import {camera,alarm,access,home,hotel,software} from './src/pages-security.mjs'
+import {camera,alarm,access,home,software} from './src/pages-security.mjs'
 import {sectors,process,back} from './src/pages-end.mjs'
 
 const root=path.dirname(fileURLToPath(import.meta.url)),out=path.join(root,'out')
-const PAGES=[cover,about,overview,wifi,fiber,firewall,server,support,pbx,camera,alarm,access,home,hotel,software,sectors,process,back]
+const PAGES=[cover,about,overview,wifi,fiber,firewall,server,support,pbx,camera,alarm,access,home,software,sectors,process,back]
 const MM=72/25.4,BLEED=3,TITLE='Magbil Teknoloji Katalog'
 const content=JSON.parse(fs.readFileSync(path.join(root,'content/katalog.json'),'utf8'))
 const read=p=>fs.readFileSync(path.join(root,p),'utf8')

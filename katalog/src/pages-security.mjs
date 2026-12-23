@@ -1,7 +1,7 @@
-// Kamera, alarm ve yangın, geçiş kontrolü, akıllı ev, otel otomasyonu, yazılım
-import {R,T,N,L,M,P,A,W,K,G,wide,svg,cable,box,text,table} from './draw.mjs'
+// Kamera, alarm ve yangın, geçiş kontrolü, akıllı ev, yazılım
+import {R,T,N,L,M,P,A,W,K,G,wide,svg,cable,text,table} from './draw.mjs'
 import {man,sit,desk,bed,sofa,lamp,plant,cam,win} from './figures.mjs'
-import {head,cta,who,changes,deliver,gap,label,step,at} from './parts.mjs'
+import {head,cta,who,changes,deliver,gap,label,at} from './parts.mjs'
 
 // üstten vaziyet planı: her kameranın gördüğü alan
 export const camera=(c,n)=>{const s=c.solutions[n],x0=16,y0=160,w=178,h=101
@@ -66,11 +66,6 @@ export const home=(c,n)=>{const s=c.solutions[n],x=36,w=138,top=36,mid=70,gr=106
  g+=[[90,41],[156,41],[96,75],[152,75]].map(([q,y])=>bulb(q,y)).join('')+ac(68,44)+ac(70,78)+R(115,gr-25,6,8,N,.8)+R(116,gr-24,4,5,G)
  g+=[['Perde',55],['Klima',77],['Panel',118],['Aydınlatma',153]].map(([t,q])=>label(q,115,t,4.2)).join('')
  return svg(g)+head(s,1,12,26)+text(1,5,32.5,`<p>${s.problem}</p>${who(s)}${changes(s)}`)+text(7,6,32.5,table(s.tech)+deliver(s))+cta(c,s.cta,n)}
-
-export const hotel=(c,n)=>{const s=c.solutions[n],y=i=>34+i*46
- const g=R(-3,-3,98,303,N)+cable(`M22 -4V${y(4)}`,G,1.6)+s.steps.map((_,i)=>step(22,y(i),i+1,W,N)).join('')
- return svg(g)+s.steps.map(([t,d],i)=>box(34,y(i)-3.7,52,`<h3 class="big" style="font-size:13pt">${t}</h3><p>${d}</p>`,'on-dark')).join('')
- +head(s,7,6,3)+text(7,6,14,`<p>${s.problem}</p>${who(s)}${changes(s)}${deliver(s)}`)+text(7,6,38.5,table(s.tech,'tight'))+cta(c,s.cta,n)}
 
 const form=(x,y)=>R(x,y,14,11,N)+[0,1,2].map(i=>R(x+1.5,y+1.8+i*3,4,1.6,M)+R(x+7,y+1.8+i*3,5.5,1.6,W)).join('')
 const doc=(x,y)=>`<path d="M${x+2} ${y-1}h7l3 3v9h-10z" fill="${N}"/>`+[0,1,2].map(i=>R(x+3.7,y+3+i*2.2,[4,6,5][i],.9,W)).join('')

@@ -38,11 +38,10 @@
       ["11", "Alarm ve yangın algılama"],
       ["12", "Personel takibi ve geçiş kontrolü"],
       ["13", "Akıllı ev sistemleri"],
-      ["14", "Otel otomasyonu"],
-      ["15", "Yazılım, web ve e-ticaret"],
-      ["16", "Sektörler"],
-      ["17", "Çalışma süreci"],
-      ["18", "İletişim"]
+      ["14", "Yazılım, web ve e-ticaret"],
+      ["15", "Sektörler"],
+      ["16", "Çalışma süreci"],
+      ["17", "İletişim"]
     ]
   },
   "overview": {
@@ -57,7 +56,7 @@
       ["7", "Geçiş kontrolü ve alarm", "Kimin, nereye, ne zaman gireceğini belirler"],
       ["8", "Bilgi işlem desteği", "Bilgisayarları ve kullanıcıları çalışır durumda tutar"]
     ],
-    "note": "Hepsini birden almanız gerekmez. Akıllı ev, otel otomasyonu ve yazılım için 13, 14 ve 15. sayfalara bakın."
+    "note": "Hepsini birden almanız gerekmez. Akıllı ev ve yazılım için 13 ve 14. sayfalara bakın."
   },
   "solutions": {
     "4": {
@@ -262,33 +261,6 @@
       "cta": "Bir gününüzü anlatın, senaryoyu yazalım."
     },
     "14": {
-      "name": "Otel otomasyonu",
-      "question": "Resepsiyon, odanın hazır olduğunu nereden biliyor?",
-      "problem": "Resepsiyon, kat hizmetleri ve kartlı kapılar ayrı çalışırsa bilgi telefonla taşınır. Bu süreçleri mevcut otel yazılımınızla birlikte değerlendirir, uygun bağlantıları planlarız.",
-      "who": "Oteller, butik oteller, apart ve tatil köyleri.",
-      "changes": [
-        "Oda durumu tek ekranda görünür.",
-        "Oda kartı konaklama süresine göre tanımlanır.",
-        "Mevcut otel yazılımınız işin merkezinde kalır."
-      ],
-      "deliver": "Süreç analizi, bağlantı planı, kurulu kartlı kilit ve oda sistemi, personel eğitimi.",
-      "tech": [
-        ["Otel yazılımı", "Mevcut PMS ile bağlantı olanağı"],
-        ["Oda kilidi", "Kartlı kilit, süreli yetki"],
-        ["Oda enerjisi", "Kartlı enerji anahtarı"],
-        ["Oda durumu", "Dolu, boş, temiz, arızalı"],
-        ["Misafir ağı", "Oda bazlı Wi-Fi girişi"]
-      ],
-      "steps": [
-        ["Rezervasyon", "Kayıt, otel yazılımınıza düşer."],
-        ["Giriş", "Resepsiyon, oda kartını konaklama süresine göre tanımlar."],
-        ["Konaklama", "Kart kapıyı açar, odanın enerjisini devreye alır."],
-        ["Kat hizmetleri", "Odanın durumu güncellenir, resepsiyon görür."],
-        ["Çıkış", "Kartın yetkisi biter, oda temizliğe geçer."]
-      ],
-      "cta": "Otelinizin akışını birlikte inceleyelim."
-    },
-    "15": {
       "name": "Yazılım, web ve e-ticaret",
       "question": "İşiniz hâlâ Excel ve kâğıtta mı yürüyor?",
       "problem": "Aynı bilgiyi birkaç yere yazmak zaman alır ve hata getirir. İş akışınıza özel uygulama, kurumsal web sitesi ve çevrimiçi mağaza geliştiririz.",
@@ -311,7 +283,7 @@
   "sectors": {
     "title": "Her binanın önceliği farklıdır",
     "rows": [
-      ["Oteller", "Odada kopmayan Wi-Fi, ayrı misafir ağı, ortak alan kameraları, kartlı oda girişi", "Wi-Fi, IP Kamera, Geçiş Kontrolü, Otel Otomasyonu"],
+      ["Oteller", "Odada kopmayan Wi-Fi, ayrı misafir ağı, ortak alan kameraları, kartlı oda girişi", "Wi-Fi, IP Kamera, Geçiş Kontrolü, Santral"],
       ["Ofisler", "Güvenli ağ, IP telefon, düzenli yedek, yerinde bilgi işlem desteği", "Firewall, Santral, Sunucu ve Yedekleme, Bilgi İşlem"],
       ["Konutlar", "Aydınlatma, iklimlendirme ve güvenliğin tek yerden yönetilmesi", "Akıllı Ev, Alarm, Wi-Fi, IP Kamera"],
       ["Fabrikalar", "Üretim ile yönetim binası arasında fiber bağlantı, saha erişiminin düzenlenmesi", "Fiber Optik, Geçiş Kontrolü, Firewall, IP Kamera"]

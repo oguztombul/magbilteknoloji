@@ -1,0 +1,11 @@
+/* Yalnızca /katalog sayfası: üst çubuk ve ortalanmış sayfalar. PDF'e girmez. */
+html { background: #dcd8cc; scroll-padding-top: 64px; }
+.bar { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 10px max(16px, calc(50vw - 105mm)); background: var(--dark); color: #fff; font: 600 15px/1.2 Archivo, sans-serif; }
+.bar a { display: inline-flex; align-items: center; min-height: 44px; }
+.bar img { display: block; width: 130px; height: auto; }
+.bar .pdf { padding: 0 18px; border-radius: 6px; background: var(--gold); color: var(--dark); font-weight: 700; }
+.bar a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.pages { width: 210mm; margin: 0 auto; padding: 24px 0; }
+.sheet + .sheet { margin-top: 24px; }
+@media (max-width: 840px) { .pages { padding: 0; } .sheet + .sheet { margin-top: 12px; } }
+@media print { .bar { display: none; } .pages { padding: 0; } .sheet + .sheet { margin: 0; } }

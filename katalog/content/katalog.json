@@ -1,0 +1,344 @@
+{
+  "contact": {
+    "phone": "0538 426 38 34",
+    "tel": "+905384263834",
+    "whatsapp": "https://wa.me/905384263834",
+    "email": "bilgi@magbilteknoloji.com",
+    "web": "magbilteknoloji.com",
+    "map": "https://www.google.com/maps/search/?api=1&query=36.918709,31.101986"
+  },
+  "cover": {
+    "title": "Binanızın bütün teknolojisi tek ekipte.",
+    "text": "Oteller, ofisler, fabrikalar ve konutlar için ağ altyapısı, kamera, alarm, geçiş kontrolü, otomasyon ve teknik destek.",
+    "place": "Antalya"
+  },
+  "about": {
+    "title": "Keşiften kuruluma",
+    "text": [
+      "Magbil Teknoloji, Antalya’da işletmeler ve konutlar için çalışan bir bilişim ve güvenlik sistemleri şirketidir. Ağ, kamera, santral, geçiş kontrolü ve otomasyonu birlikte planlar, kurar ve destekleriz.",
+      "İlk görüşmede mevcut altyapınızı ve yaşadığınız sorunları dinleriz. Sahada ihtiyaçları belirler, ekipman ve işçilik kapsamını teklifimizde açıklarız."
+    ],
+    "howTitle": "Nasıl çalışırız?",
+    "how": [
+      ["Önce keşif", "İhtiyacı masada değil, sahada belirleriz."],
+      ["Açık teklif", "Ekipman ve işçilik kapsamını teklifte görürsünüz."],
+      ["Birlikte test", "Kurulan sistemi sizinle birlikte deneriz."],
+      ["Sonrasında destek", "Kullanım ve bakım desteği veririz."]
+    ],
+    "tocTitle": "İçindekiler",
+    "toc": [
+      ["3", "Çözümler tek bakışta"],
+      ["4", "Network ve Wi-Fi"],
+      ["5", "Fiber optik ve yapısal kablolama"],
+      ["6", "Firewall ve siber güvenlik"],
+      ["7", "Sunucu ve yedekleme"],
+      ["8", "Bilgi işlem ve teknik servis"],
+      ["9", "Santral ve IP telefon"],
+      ["10", "IP kamera sistemleri"],
+      ["11", "Alarm ve yangın algılama"],
+      ["12", "Personel takibi ve geçiş kontrolü"],
+      ["13", "Akıllı ev sistemleri"],
+      ["14", "Otel otomasyonu"],
+      ["15", "Yazılım, web ve e-ticaret"],
+      ["16", "Sektörler"],
+      ["17", "Çalışma süreci"],
+      ["18", "İletişim"]
+    ]
+  },
+  "overview": {
+    "title": "Bir binada hangi sistem nerede çalışır?",
+    "items": [
+      ["1", "Network ve fiber", "Katları ve binaları birbirine bağlar"],
+      ["2", "Firewall", "Misafir ve çalışan ağlarını ayırır, dışarıdan erişimi denetler"],
+      ["3", "Wi-Fi", "Odada, ofiste ve ortak alanda bağlantı verir"],
+      ["4", "Sunucu ve yedekleme", "Dosyaları tek yerde tutar, düzenli yedekler"],
+      ["5", "Santral ve IP telefon", "Dahili hatları ve çağrı gruplarını yönetir"],
+      ["6", "IP kamera", "Girişleri ve ortak alanları kaydeder"],
+      ["7", "Geçiş kontrolü ve alarm", "Kimin, nereye, ne zaman gireceğini belirler"],
+      ["8", "Bilgi işlem desteği", "Bilgisayarları ve kullanıcıları çalışır durumda tutar"]
+    ],
+    "note": "Hepsini birden almanız gerekmez. Akıllı ev, otel otomasyonu ve yazılım için 13, 14 ve 15. sayfalara bakın."
+  },
+  "solutions": {
+    "4": {
+      "name": "Network ve Wi-Fi",
+      "question": "Wi-Fi lobide çekiyor, odada kopuyor mu?",
+      "problem": "Sorun çoğu zaman internet hızı değildir. Erişim noktaları yanlış yerdedir, sayıları yetmez veya aynı kanalda birbirini bozar.",
+      "who": "Oteller, ofisler, fabrikalar ve geniş konutlar.",
+      "changes": [
+        "Erişim noktaları kapsama ve kullanıcı yoğunluğuna göre yerleşir.",
+        "Misafir ağı, işletme ağından ayrılır.",
+        "Kablolu ve kablosuz ağ birlikte planlanır."
+      ],
+      "deliver": "Cihaz yerleşim planı, kurulu kablolu ağ ve Wi-Fi, kapsama testi.",
+      "tech": [
+        ["Standartlar", "Wi-Fi 6, Wi-Fi 6E, Wi-Fi 7"],
+        ["Bantlar", "2,4 / 5 / 6 GHz"],
+        ["Planlama", "Kapsama ve kullanıcı yoğunluğu"],
+        ["Güvenlik", "WPA3, ayrı misafir ağı"],
+        ["Kablolu ağ", "Switch, VLAN, PoE ile besleme"]
+      ],
+      "cta": "Sinyalin zayıf olduğu yerleri birlikte bulalım."
+    },
+    "5": {
+      "name": "Fiber optik ve yapısal kablolama",
+      "question": "Hangi kablonun nereye gittiğini bilen var mı?",
+      "problem": "Etiketsiz ve sonradan eklenmiş kablolar arızayı bulmayı zorlaştırır. Binalar arasındaki uzun mesafede ise bakır kablo yetersiz kalır, fiber gerekir.",
+      "who": "Yeni bina yapan, kablolamasını yenileyen veya birden çok binası olan işletmeler.",
+      "changes": [
+        "Binalar fiber hatla bağlanır.",
+        "Her kat kendi dağıtım noktasından beslenir.",
+        "Her hat etiketlidir, arıza daha kolay bulunur."
+      ],
+      "deliver": "Fiber bağlantı, kat dağıtımı, sonlandırılmış ve etiketlenmiş hatlar.",
+      "tech": [
+        ["Binalar arası", "Tek modlu veya çok modlu fiber"],
+        ["Kat içi", "Cat6 ve Cat6A bakır kablo"],
+        ["Dağıtım", "Kabin, patch panel, fiber panel"],
+        ["Sonlandırma", "Fiber ek, priz ve panel uçları"],
+        ["Bakır hat sınırı", "Ethernet için en çok 100 metre"]
+      ],
+      "cta": "Kablolama ihtiyacınızı yerinde çıkaralım."
+    },
+    "6": {
+      "name": "Firewall ve siber güvenlik",
+      "question": "Misafirin telefonu muhasebe bilgisayarını görebiliyor mu?",
+      "problem": "Herkes aynı ağdaysa bir cihaza giren saldırgan diğerlerine de ulaşabilir. Bu yüzden misafir, çalışan ve kritik sistemlerin ağları birbirinden ayrılmalıdır.",
+      "who": "Misafirine internet veren, müşteri verisi tutan veya uzaktan çalışanı olan işletmeler.",
+      "changes": [
+        "Misafir ve çalışan ağları ayrı çalışır.",
+        "Herkes yalnızca işi için gereken yere erişir.",
+        "Uzaktan erişim şifreli bağlantıyla yapılır."
+      ],
+      "deliver": "Kurulmuş güvenlik duvarı, ağ ayrımı, erişim kuralları, uzaktan erişim ayarı.",
+      "tech": [
+        ["Güvenlik duvarı", "Uygulama ve kullanıcı bazlı kurallar"],
+        ["Ağ ayrımı", "VLAN, bölümler arası denetim"],
+        ["Uzaktan erişim", "VPN, çok faktörlü giriş"],
+        ["Saldırı önleme", "IPS, zararlı site filtresi"],
+        ["Kayıt", "Erişim ve olay kayıtları"]
+      ],
+      "kvkk": "6698 sayılı Kanun’un 12. maddesi, veri sorumlusunun kişisel verileri korumak için gerekli teknik ve idari tedbirleri almasını zorunlu kılar.",
+      "cta": "Ağınızı kimlerin gördüğüne birlikte bakalım."
+    },
+    "7": {
+      "name": "Sunucu ve yedekleme",
+      "question": "Dosyalarınız bugün silinse geri gelir mi?",
+      "problem": "Yedek almak tek başına yetmez. Geri yüklemesi denenmemiş bir yedeğin çalışıp çalışmadığı, ancak ihtiyaç duyulduğunda anlaşılır.",
+      "who": "Dosyalarını ortak kullanan, muhasebe veya otel programını kendi sunucusunda tutan işletmeler.",
+      "changes": [
+        "Dosyalar tek yerde durur, herkes yetkisi kadarını görür.",
+        "Yedekler otomatik alınır.",
+        "Geri yükleme testi planlı olarak yapılır."
+      ],
+      "deliver": "Kurulu sunucu, erişim yetkileri, yedekleme planı, geri yükleme testi.",
+      "tech": [
+        ["Dosya erişimi", "Kullanıcı ve grup bazlı yetki"],
+        ["Yedekleme", "Otomatik, zamanlanmış"],
+        ["Yedeğin yeri", "Ayrı cihaz ve bina dışı kopya"],
+        ["Güç", "UPS ile kesintide düzgün kapanma"],
+        ["Test", "Dosya ve sistem geri yükleme"]
+      ],
+      "cta": "Yedeğinizi birlikte deneyelim."
+    },
+    "8": {
+      "name": "Bilgi işlem ve teknik servis",
+      "question": "Bilgisayar bozulunca kimi arıyorsunuz?",
+      "problem": "Her işletmenin tam zamanlı bir bilgi işlem çalışanı olmayabilir. Kullanıcı hesaplarını, cihaz bakımını ve günlük destek taleplerini yerinde veya uzaktan yönetiriz.",
+      "who": "Kendi bilgi işlem ekibi olmayan veya ekibine destek arayan işletmeler.",
+      "changes": [
+        "Destek için arayacağınız tek bir ekip olur.",
+        "Bilgisayar, kullanımınıza uygun seçilir.",
+        "Arızalı parça tespit edilir ve değiştirilir."
+      ],
+      "deliver": "Kurulu bilgisayarlar, tanımlı kullanıcı hesapları, bakım ve arıza desteği.",
+      "tech": [
+        ["Satış", "Masaüstü, dizüstü, çevre birimleri"],
+        ["Teknik servis", "Arıza tespiti, parça değişimi"],
+        ["Kullanıcılar", "Hesap açma, yetki, e-posta"],
+        ["Bakım", "Güncelleme, temizlik, kontrol"],
+        ["Destek", "Uzaktan veya yerinde"]
+      ],
+      "cta": "Destek ihtiyacınızı konuşalım."
+    },
+    "9": {
+      "name": "Santral ve IP telefon",
+      "question": "Mesai bitince gelen aramalar nereye gidiyor?",
+      "problem": "Yanlış kişiye düşen veya hiç açılmayan her arama bir müşteri kaybettirebilir. Santral, aramayı günün saatine ve konusuna göre doğru kişiye yönlendirir.",
+      "who": "Birden çok bölümü, odası veya şubesi olan işletmeler.",
+      "changes": [
+        "Arama doğru bölüme bağlanır.",
+        "Bir dahili meşgulse sıradaki çalar.",
+        "Mesai dışı aramalar belirlediğiniz numaraya gider."
+      ],
+      "deliver": "Kurulu santral, dahili numara listesi, çağrı grupları, yönlendirme ayarları.",
+      "tech": [
+        ["Dahili hatlar", "Masa telefonu, telsiz telefon, uygulama"],
+        ["Çağrı grupları", "Sıralı veya birlikte çalma"],
+        ["Karşılama", "Sesli menü, mesai saati ayarı"],
+        ["Dış hat", "SIP hat, mevcut hatların bağlanması"],
+        ["Şubeler", "Ortak dahili numara planı"]
+      ],
+      "cta": "Çağrı akışınızı birlikte çizelim."
+    },
+    "10": {
+      "name": "IP kamera sistemleri",
+      "question": "Kameranız olayı görüyor mu, sadece kaydediyor mu?",
+      "problem": "Kamera sayısı tek başına güvenlik sağlamaz. Yanlış açıyla takılan kamera yüzü veya plakayı göstermez, yetersiz disk ise kaydı erken siler.",
+      "who": "Oteller, ofisler, fabrikalar, siteler ve konutlar.",
+      "changes": [
+        "Her kameranın neyi göreceği önceden belirlenir.",
+        "Kayıt süresi kullanımınıza göre hesaplanır.",
+        "Görüntüler yetkili telefondan da izlenebilir."
+      ],
+      "deliver": "Kamera yerleşim planı, kurulu kameralar ve kayıt cihazı, kullanıcı yetkileri.",
+      "tech": [
+        ["Kamera tipleri", "Dome, bullet, hareketli (PTZ)"],
+        ["Gece görüşü", "Kızılötesi veya beyaz ışık"],
+        ["Kayıt", "NVR, kapasite hesabı"],
+        ["Besleme", "PoE, veri ve güç tek kabloda"],
+        ["Erişim", "Kullanıcı bazlı izleme yetkisi"]
+      ],
+      "cta": "Kör noktaları birlikte bulalım."
+    },
+    "11": {
+      "name": "Alarm ve yangın algılama",
+      "question": "Bina boşken bir şey olsa nasıl öğrenirsiniz?",
+      "problem": "Hırsız alarmı ve yangın algılama iki ayrı sistemdir. İlki kapı, pencere ve hareketi izler. İkincisi duman ve ısıyı algılayıp binadakileri uyarır.",
+      "who": "Gece boş kalan iş yerleri, oteller, depolar ve konutlar.",
+      "changes": [
+        "Bina bölgelere ayrılır, alarmın yeri belli olur.",
+        "Alarm bildirimi seçtiğiniz kişilere gider.",
+        "Yangın sistemi binanın projesine göre kurulur."
+      ],
+      "deliver": "Bölge listesi, kurulu panel, dedektör ve uyarı cihazları, kullanım anlatımı.",
+      "tech": [
+        ["Alarm sensörleri", "Kapı, pencere, hareket"],
+        ["Yangın dedektörü", "Duman, ısı"],
+        ["Yangın paneli", "Konvansiyonel veya adresli"],
+        ["Uyarı", "Siren, flaşör, yangın butonu"],
+        ["Bildirim", "Telefon uygulaması, arama"]
+      ],
+      "cta": "Bölgeleri yerinde belirleyelim."
+    },
+    "12": {
+      "name": "Personel takibi ve geçiş kontrolü",
+      "question": "Depoya dün akşam kim girdi?",
+      "problem": "Anahtar kopyalanır, kaybolur ve kimin kullandığını göstermez. Kartlı geçişte her kapı için kimin, hangi saatte girebileceği tanımlanır ve geçişler kaydedilir.",
+      "who": "Vardiyalı çalışan, deposu veya yetkili alanı olan işletmeler, siteler ve oteller.",
+      "changes": [
+        "Her alanın erişim yetkisi ayrı tanımlanır.",
+        "Kaybolan kart sistemden iptal edilir.",
+        "Giriş çıkış saatleri rapor olarak alınır."
+      ],
+      "deliver": "Kurulu kapı ve turnikeler, kullanıcı grupları, saat kuralları, rapor ekranı.",
+      "tech": [
+        ["Geçiş noktası", "Kapı, turnike, bariyer"],
+        ["Tanıma", "Kart, şifre, mobil"],
+        ["Yetki", "Alan, kullanıcı grubu, saat"],
+        ["Rapor", "Giriş çıkış, geç kalma, mesai"],
+        ["Acil durum", "Yangında kapıların serbest kalması"]
+      ],
+      "cta": "Kapı ve yetki listenizi birlikte çıkaralım."
+    },
+    "13": {
+      "name": "Akıllı ev sistemleri",
+      "question": "Evden çıkarken kaç düğmeye basıyorsunuz?",
+      "problem": "Işık, klima, perde ve alarm ayrı kumandalarla çalışınca kullanımı zorlaşır. Bunları günlük alışkanlıklarınıza göre tek senaryoda birleştiririz.",
+      "who": "Villa ve daire sahipleri, konut projeleri.",
+      "changes": [
+        "Tek dokunuşla evden çıkış: ışıklar söner, perdeler kapanır.",
+        "Klima, siz gelmeden çalışabilir.",
+        "Duvar paneli ve telefon aynı sistemi yönetir."
+      ],
+      "deliver": "Senaryo listesi, kurulu sistem, telefon uygulaması, kullanım anlatımı.",
+      "tech": [
+        ["Aydınlatma", "Açma, kapama, kısma"],
+        ["İklimlendirme", "Klima, yerden ısıtma"],
+        ["Perde ve panjur", "Motorlu, zamanlanmış"],
+        ["Güvenlik", "Alarm ve kamera ile birlikte"],
+        ["Kontrol", "Duvar paneli, telefon, anahtar"]
+      ],
+      "cta": "Bir gününüzü anlatın, senaryoyu yazalım."
+    },
+    "14": {
+      "name": "Otel otomasyonu",
+      "question": "Resepsiyon, odanın hazır olduğunu nereden biliyor?",
+      "problem": "Resepsiyon, kat hizmetleri ve kartlı kapılar ayrı çalışırsa bilgi telefonla taşınır. Bu süreçleri mevcut otel yazılımınızla birlikte değerlendirir, uygun bağlantıları planlarız.",
+      "who": "Oteller, butik oteller, apart ve tatil köyleri.",
+      "changes": [
+        "Oda durumu tek ekranda görünür.",
+        "Oda kartı konaklama süresine göre tanımlanır.",
+        "Mevcut otel yazılımınız işin merkezinde kalır."
+      ],
+      "deliver": "Süreç analizi, bağlantı planı, kurulu kartlı kilit ve oda sistemi, personel eğitimi.",
+      "tech": [
+        ["Otel yazılımı", "Mevcut PMS ile bağlantı olanağı"],
+        ["Oda kilidi", "Kartlı kilit, süreli yetki"],
+        ["Oda enerjisi", "Kartlı enerji anahtarı"],
+        ["Oda durumu", "Dolu, boş, temiz, arızalı"],
+        ["Misafir ağı", "Oda bazlı Wi-Fi girişi"]
+      ],
+      "steps": [
+        ["Rezervasyon", "Kayıt, otel yazılımınıza düşer."],
+        ["Giriş", "Resepsiyon, oda kartını konaklama süresine göre tanımlar."],
+        ["Konaklama", "Kart kapıyı açar, odanın enerjisini devreye alır."],
+        ["Kat hizmetleri", "Odanın durumu güncellenir, resepsiyon görür."],
+        ["Çıkış", "Kartın yetkisi biter, oda temizliğe geçer."]
+      ],
+      "cta": "Otelinizin akışını birlikte inceleyelim."
+    },
+    "15": {
+      "name": "Yazılım, web ve e-ticaret",
+      "question": "İşiniz hâlâ Excel ve kâğıtta mı yürüyor?",
+      "problem": "Aynı bilgiyi birkaç yere yazmak zaman alır ve hata getirir. İş akışınıza özel uygulama, kurumsal web sitesi ve çevrimiçi mağaza geliştiririz.",
+      "who": "İşini Excel ile yürüten, web sitesi olmayan veya internetten satışa başlayacak işletmeler.",
+      "changes": [
+        "Bilgi bir kez girilir, herkes aynı ekrana bakar.",
+        "Siteniz telefonda da rahat okunur.",
+        "Ürün ve siparişler tek panelden yönetilir."
+      ],
+      "deliver": "İhtiyaç listesi, çalışan yazılım veya site, yönetim paneli, kullanım eğitimi.",
+      "tech": [
+        ["Özel uygulama", "İş takibi, teklif, stok, rapor"],
+        ["Kurumsal site", "Tanıtım, iletişim, harita"],
+        ["E-ticaret", "Ürün kataloğu, sipariş süreci"],
+        ["Ürün satışı", "Teknoloji ürünleri tedariki"]
+      ],
+      "cta": "İş akışınızı anlatın, birlikte çizelim."
+    }
+  },
+  "sectors": {
+    "title": "Her binanın önceliği farklıdır",
+    "rows": [
+      ["Oteller", "Odada kopmayan Wi-Fi, ayrı misafir ağı, ortak alan kameraları, kartlı oda girişi", "Wi-Fi, IP Kamera, Geçiş Kontrolü, Otel Otomasyonu"],
+      ["Ofisler", "Güvenli ağ, IP telefon, düzenli yedek, yerinde bilgi işlem desteği", "Firewall, Santral, Sunucu ve Yedekleme, Bilgi İşlem"],
+      ["Konutlar", "Aydınlatma, iklimlendirme ve güvenliğin tek yerden yönetilmesi", "Akıllı Ev, Alarm, Wi-Fi, IP Kamera"],
+      ["Fabrikalar", "Üretim ile yönetim binası arasında fiber bağlantı, saha erişiminin düzenlenmesi", "Fiber Optik, Geçiş Kontrolü, Firewall, IP Kamera"]
+    ],
+    "needTitle": "Öne çıkan ihtiyaç",
+    "fitTitle": "Uygun çözümler",
+    "note": "Sektörünüz burada yoksa da arayın, ihtiyacınızı dinleyelim."
+  },
+  "process": {
+    "title": "İlk görüşmeden desteğe 4 adım",
+    "steps": [
+      ["Görüşme ve keşif", "Sorununuzu dinler, sahada mevcut altyapıya bakarız", "İhtiyaç listesi"],
+      ["Plan ve teklif", "Yerleşimi, ekipmanı ve işçiliği belirleriz", "Kapsamı açık yazılmış teklif"],
+      ["Kurulum", "Kabloyu çeker, cihazları takar ve ayarlarız", "Etiketli hatlar, ayarlanmış cihazlar"],
+      ["Test ve destek", "Sistemi birlikte dener, kullanımını anlatırız", "Çalışan sistem, kullanım ve bakım desteği"]
+    ],
+    "getTitle": "Elinize ne geçer?"
+  },
+  "back": {
+    "title": "Projenizi konuşalım",
+    "text": "Mevcut altyapınızı ve yaşadığınız sorunu anlatın. Neyin gerekli olduğunu sahada birlikte belirleyelim.",
+    "phoneTitle": "WhatsApp ve telefon",
+    "mailTitle": "E-posta",
+    "webTitle": "Web",
+    "addressTitle": "Adres",
+    "address": ["Merkez Mah. 2202 Sk. A. Kınay Apt.", "No: 1 İç Kapı No: 1, Serik / Antalya"],
+    "scan": "Okutun, WhatsApp’tan yazın.",
+    "legal": "MAGBİL TEKNOLOJİ & GÜVENLİK SAN. TİC. LTD. ŞTİ. Çizimler örnektir. Cihazlar ve kapsam projeye göre değişir."
+  }
+}

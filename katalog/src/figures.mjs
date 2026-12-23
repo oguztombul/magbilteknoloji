@@ -1,0 +1,14 @@
+// Düz siluetler: insan, mobilya, WiFi cihazı. y = zemin çizgisi, birim mm.
+import {R,N,M,A,W} from './draw.mjs'
+// people, feet at y
+export const man=(x,y,{c=N,hat=0,bag=0,coat=0,phone=0}={})=>`<circle cx="${x}" cy="${y-15.2}" r="1.75" fill="${c}"/>`+(hat?`<path d="M${x-2.4} ${y-15.6}a2.4 2.3 0 0 1 4.800 0z" fill="${A}"/>`:'')+`<path d="M${x-2.500} ${y-6.800}v-3.900a2.200 2.200 0 0 1 2.200-2.200h.6a2.200 2.200 0 0 1 2.200 2.200v3.900h-1v6.800h-1.200v-6h-.6v6h-1.200v-6.800z" fill="${c}"/>`+(coat?`<path d="M${x-2} ${y-12.300}h4l.5 7.800h-1.900l-.6-5.500-.6 5.500h-1.900z" fill="${W}" stroke="${N}" stroke-width=".3"/>`:'')+(bag?R(x+3.600,y-5,3.600,5,A)+`<path d="M${x+4.500} ${y-5}v-3.200h1.800v3.200" fill="none" stroke="${N}" stroke-width=".4"/>`:'')+(phone?`<path d="M${x+1.800} ${y-11}l2.600-1.200" stroke="${c}" stroke-width="1"/>`+R(x+4,y-14,1.300,2.400,A):'')
+export const sit=(x,y,c=N)=>`<circle cx="${x}" cy="${y-12.800}" r="1.700" fill="${c}"/><path d="M${x-2} ${y-4.500}v-4.300a2 2 0 0 1 3.600-1.200l3 1.600-.5 1-2.400-.8v2.200h3v5.900h-1.200v-4.400z" fill="${c}"/>`+R(x-3.200,y-9,.8,5.200,M)+R(x-3.200,y-4.400,4.600,.8,M)+R(x-1.300,y-3.600,.7,3.600,M)
+export const desk=(x,y,w=13)=>R(x,y-6.600,w,1,N)+R(x+.8,y-5.600,.8,5.600,N)+R(x+w-1.600,y-5.600,.8,5.600,N)+R(x+w*.38,y-12.300,6.400,4.300,N)+R(x+w*.38+.5,y-11.800,5.400,3.300,M)+R(x+w*.38+2.800,y-8,.8,1.400,N)
+export const bed=(x,y,pat)=>R(x,y-10,1.100,10,N)+R(x,y-4.600,21,1.800,N)+R(x+20,y-4.600,1,4.600,N)+R(x+1.600,y-6.600,4.800,2,M)+R(x+(pat?7:6.900),y-7,13.600,2.400,A)+(pat?`<circle cx="${x+4.600}" cy="${y-7.900}" r="1.500" fill="${N}"/>`:'')
+export const win=(x,y,w=11,h=9)=>R(x,y,w,h,'#C7D8E8')+R(x+w/2-.25,y,.5,h,W)
+export const lamp=(x,y)=>R(x-.25,y-9,.5,9,N)+R(x-1.800,y-.6,3.600,.6,N)+`<path d="M${x-1.500} ${y-11.800}h3l1 3h-5z" fill="${M}"/>`
+export const plant=(x,y)=>`<path d="M${x-1.500} ${y-3}h3l-.5 3h-2z" fill="${N}"/><path d="M${x} ${y-3}c-3-1-3-4-2.600-5.500 1.600.6 2.500 2 2.600 3.500 0-2.500.8-4.500 2.600-5.500.6 3-.2 6-2.600 7.500z" fill="${A}"/>`
+export const ap=(x,y)=>`<path d="M${x-3} ${y}h6l-.9 1.500h-4.200z" fill="${W}" stroke="${N}" stroke-width=".35"/><path d="M${x-2.600} ${y+3.300}a4 4 0 0 0 5.200 0M${x-4.400} ${y+4.900}a6.800 6.800 0 0 0 8.800 0" fill="none" stroke="${A}" stroke-width=".55"/>`
+export const sofa=(x,y,w=24)=>R(x,y-9.5,w,6,A)+R(x,y-5.2,w,3.4,N)+R(x-1.800,y-7.600,2.600,6.600,N)+R(x+w-.8,y-7.600,2.600,6.600,N)+R(x,y-1.2,1,1.2,N)+R(x+w-1,y-1.2,1,1.2,N)
+export const cam=(x,y)=>R(x-2.800,y,5.600,1.300,N)+`<path d="M${x-2.200} ${y+1.300}a2.200 2.400 0 0 0 4.400 0z" fill="${N}"/><circle cx="${x}" cy="${y+2.200}" r=".75" fill="${W}"/>`
+export const ipPhone=(x,y)=>R(x-7.6,y-.6,2.800,15.200,N,1.200)+R(x-5,y,10,14,N,.8)+R(x-3.600,y+1.800,7.200,4.200,M)+[0,1,2].map(j=>[0,1,2].map(i=>R(x-3.400+i*2.600,y+7.400+j*1.900,1.700,1.100,W)).join('')).join('')
